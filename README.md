@@ -18,7 +18,7 @@
 ## התקנה
 
 ```powershell
-git clone https://github.com/avi-rav/camera-viwer.git camera-viewer
+git clone https://github.com/avi-rav/camera-viewer.git
 cd camera-viewer
 powershell -ExecutionPolicy Bypass -File scripts\setup.ps1
 ```
